@@ -6,7 +6,11 @@
 
 ## Install
 
-Copy the desired skill folder into your tool's skills directory, or paste its `SKILL.md` into a chat.
+```sh
+npx skills add Rahulm38/skills
+```
+
+Choose a single skill with `--skill <name>`. Review instructions before installing. Alternatively, copy a skill folder into your tool's skills directory.
 
 - Claude Code: `.claude/skills/`
 - Codex: `.agents/skills/`
