@@ -1,44 +1,41 @@
-# Open Product & Engineering Skills
+# Skills
 
-A sanitized collection of reusable skills for product, writing, design, Jira, pull requests, prototyping, verification, and knowledge management.
+49 reusable product and engineering skills. Start with [`superpm`](superpm/SKILL.md) if you are unsure which one to use.
 
-These skills are intentionally company-agnostic. They contain no employer-specific workflows, internal product names, private URLs, customer data, or proprietary implementation details.
+[Browse skills](https://rahulm38.github.io/skills/)
 
-## Skills
+## Install
 
-- [`bro`](./bro/SKILL.md) — restate dense responses in plain language.
-- [`build-product-knowledge-vault`](./build-product-knowledge-vault/SKILL.md) — build source-linked product and code knowledge vaults.
-- [`building-product-prototypes`](./building-product-prototypes/SKILL.md) — build staged, reviewable product prototypes using the target product's design system.
-- [`create-jira-ticket`](./create-jira-ticket/SKILL.md) — investigate, draft, create, and verify Jira issues.
-- [`diagram-design`](./diagram-design/SKILL.md) — design clear product, process, architecture, data, and state diagrams.
-- [`grill-ticket-before-code`](./grill-ticket-before-code/SKILL.md) — audit a ticket against code and tests before implementation.
-- [`humanise`](./humanise/SKILL.md) — rewrite drafts in a natural, reader-appropriate voice.
-- [`raise-pr`](./raise-pr/SKILL.md) — prepare, validate, create, and verify pull requests.
-- [`reconcile-ticket-pr-feedback`](./reconcile-ticket-pr-feedback/SKILL.md) — reconcile ticket, code, test, and review evidence.
-- [`slop-killer`](./slop-killer/SKILL.md) — remove generic AI-sounding filler and repetition.
-- [`verify-and-report-jira`](./verify-and-report-jira/SKILL.md) — verify changes against acceptance criteria and prepare evidence-backed Jira updates.
+Copy the desired skill folder into your tool's skills directory, or paste its `SKILL.md` into a chat.
 
-## Public-repo policy
+- Claude Code: `.claude/skills/`
+- Codex: `.agents/skills/`
+- Cursor: `.cursor/skills/`
 
-- No employer or client-specific workflows.
-- No internal product names, private domains, email addresses, credentials, customer data, or proprietary identifiers.
-- Examples use generic names and synthetic values.
-- Product-specific test kits and internal-only skills from the source pack are intentionally excluded.
-- Large demo/example galleries are omitted when the reusable skill can remain self-contained without them.
+## Catalog
 
-## Structure
+**Start here** — [`superpm`](superpm/SKILL.md)
 
-Each skill keeps its main instructions in `SKILL.md`. Some skills also include an `agents/openai.yaml`, evals, or small references when those materially improve the reusable workflow.
+**Strategy** — [`business-model`](business-model/SKILL.md), [`competitor-analysis`](competitor-analysis/SKILL.md), [`market-scan`](market-scan/SKILL.md), [`okrs`](okrs/SKILL.md), [`product-strategy`](product-strategy/SKILL.md)
 
+**Discovery** — [`build-product-knowledge-vault`](build-product-knowledge-vault/SKILL.md), [`jobs-to-be-done`](jobs-to-be-done/SKILL.md), [`journey-map`](journey-map/SKILL.md), [`problem-framing`](problem-framing/SKILL.md), [`request-intake`](request-intake/SKILL.md)
 
-## License and reuse
+**Research** — [`interview-guide`](interview-guide/SKILL.md), [`interview-synthesis`](interview-synthesis/SKILL.md), [`survey-design`](survey-design/SKILL.md), [`usability-test`](usability-test/SKILL.md), [`voice-of-customer`](voice-of-customer/SKILL.md)
 
-The [MIT license](LICENSE) applies only to original code and documentation identified in [LICENSE_SCOPE.md](LICENSE_SCOPE.md). Synthetic evaluation fixtures and third-party material are excluded. Read [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) before reusing assets, names, or linked material. MIT permits reuse of covered material when its notice is preserved; it does not grant rights to excluded material.
+**Decisions** — [`assumption-mapping`](assumption-mapping/SKILL.md), [`decision-questionnaire`](decision-questionnaire/SKILL.md), [`experiment-design`](experiment-design/SKILL.md), [`grill`](grill/SKILL.md), [`investment-decision`](investment-decision/SKILL.md), [`opportunity-tree`](opportunity-tree/SKILL.md), [`press-release`](press-release/SKILL.md)
 
-## Privacy and security
+**Design** — [`building-product-prototypes`](building-product-prototypes/SKILL.md), [`diagram-design`](diagram-design/SKILL.md)
 
-The catalog is static and has no project-owned upload, account, or analytics features. GitHub Pages logs visitor IP addresses for security. Do not publish private work material, customer data, or credentials in this repository or its public issues. See [PRIVACY.md](PRIVACY.md) and [SECURITY.md](SECURITY.md).
+**Go to market** — [`gtm-strategy`](gtm-strategy/SKILL.md), [`positioning`](positioning/SKILL.md), [`pricing`](pricing/SKILL.md)
 
-## Contributing
+**Delivery** — [`create-jira-ticket`](create-jira-ticket/SKILL.md), [`grill-ticket-before-code`](grill-ticket-before-code/SKILL.md), [`launch-plan`](launch-plan/SKILL.md), [`prd`](prd/SKILL.md), [`prd-to-tickets`](prd-to-tickets/SKILL.md), [`raise-pr`](raise-pr/SKILL.md), [`reconcile-ticket-pr-feedback`](reconcile-ticket-pr-feedback/SKILL.md), [`verify-and-report-jira`](verify-and-report-jira/SKILL.md)
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) before proposing changes.
+**Analytics** — [`business-metrics`](business-metrics/SKILL.md), [`experiment-readout`](experiment-readout/SKILL.md), [`feedback-triage`](feedback-triage/SKILL.md), [`growth-loops`](growth-loops/SKILL.md), [`iterate-or-pivot`](iterate-or-pivot/SKILL.md), [`metrics-plan`](metrics-plan/SKILL.md), [`retention-diagnosis`](retention-diagnosis/SKILL.md), [`sunset`](sunset/SKILL.md)
+
+**Alignment** — [`stakeholder-map`](stakeholder-map/SKILL.md), [`stakeholder-update`](stakeholder-update/SKILL.md)
+
+**Writing** — [`bro`](bro/SKILL.md), [`humanise`](humanise/SKILL.md), [`slop-killer`](slop-killer/SKILL.md)
+
+## Reuse
+
+Keep examples synthetic and employer-agnostic. See [license scope](LICENSE_SCOPE.md), [notices](THIRD_PARTY_NOTICES.md), [privacy](PRIVACY.md) and [security](SECURITY.md).
