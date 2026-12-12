@@ -1,6 +1,6 @@
 # Skills
 
-50 reusable product and engineering skills. Start with [`superpm`](superpm/SKILL.md) if you are unsure which one to use.
+51 reusable product and engineering skills. Start with [`superpm`](superpm/SKILL.md) if you are unsure which one to use.
 
 [Browse skills](https://rahulm38.github.io/skills/)
 
@@ -32,7 +32,7 @@ See how Campaign Launchpad turns a previous campaign's results into a new rollou
 
 **Decisions** — [`assumption-mapping`](assumption-mapping/SKILL.md), [`decision-questionnaire`](decision-questionnaire/SKILL.md), [`experiment-design`](experiment-design/SKILL.md), [`grill`](grill/SKILL.md), [`investment-decision`](investment-decision/SKILL.md), [`opportunity-tree`](opportunity-tree/SKILL.md), [`press-release`](press-release/SKILL.md)
 
-**Design** — [`building-product-prototypes`](building-product-prototypes/SKILL.md), [`diagram-design`](diagram-design/SKILL.md)
+**Design** — [`building-product-prototypes`](building-product-prototypes/SKILL.md), [`diagram-design`](diagram-design/SKILL.md), [`meme-deck`](meme-deck/SKILL.md)
 
 **Go to market** — [`campaign-launchpad`](campaign-launchpad/SKILL.md), [`gtm-strategy`](gtm-strategy/SKILL.md), [`positioning`](positioning/SKILL.md), [`pricing`](pricing/SKILL.md)
 

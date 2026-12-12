@@ -9,4 +9,6 @@ Identify the decision, stage, evidence and missing inputs. Choose one matching s
 
 Route a request for an Excel campaign workbook, including a campaign refresh based on previous results, to [`campaign-launchpad`](../campaign-launchpad/SKILL.md). Use [`gtm-strategy`](../gtm-strategy/SKILL.md) for customer and channel strategy, and [`launch-plan`](../launch-plan/SKILL.md) for release readiness.
 
+Route a request for an editable meme presentation in tldraw to [`meme-deck`](../meme-deck/SKILL.md).
+
 Return a concise, actionable result. Distinguish evidence, assumptions and unknowns; use only authorized sources and synthetic examples. Never invent results or disclose confidential material.
