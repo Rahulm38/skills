@@ -1,3 +1,5 @@
 # License scope
 
-MIT covers original code and documentation the owner is authorized to license. Synthetic evaluation fixtures, third-party material, trademarks and linked content are excluded. The 38 SuperPM-derived adaptations have unverified source licensing and are excluded from the MIT grant pending confirmation. See [notices](THIRD_PARTY_NOTICES.md).
+The repository's [MIT license](LICENSE) covers original code and documentation the owner is authorized to license. This includes the original Campaign Launchpad instructions, workbook renderer, and fictional example workbook.
+
+The exclusions cover synthetic evaluation fixtures, third-party material, trademarks, and linked content. The 38 adaptations from the original SuperPM pack remain outside the MIT grant pending confirmation of their source licensing. See [third-party notices](THIRD_PARTY_NOTICES.md).

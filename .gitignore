@@ -19,6 +19,9 @@
 *.sqlite3
 *.db
 
+# Public workbook with fictional data
+!/examples/campaign-launchpad-demo.xlsx
+
 # Local files
 .DS_Store
 *.bak

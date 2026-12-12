@@ -16,6 +16,10 @@ Choose a single skill with `--skill <name>`. Review instructions before installi
 - Codex: `.agents/skills/`
 - Cursor: `.cursor/skills/`
 
+## Campaign Launchpad example
+
+See how Campaign Launchpad turns a previous campaign's results into a new rollout, with different journeys for current and older product versions. The workbook uses a fictional checklist launch and includes all eight sheets. [Download the example Excel workbook](https://rahulm38.github.io/skills/examples/campaign-launchpad-demo.xlsx).
+
 ## Catalog
 
 **Start here** — [`superpm`](superpm/SKILL.md)

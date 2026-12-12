@@ -47,3 +47,5 @@ python3 /path/to/campaign-launchpad/scripts/render_workbook.py plan.json campaig
 ```
 
 Keep one filterable worksheet per table with a title, frozen headers, and wrapped text. Open the saved workbook and verify the sheet order, readability, audience and asset ID references, supported and unsupported routes, and a concrete next action for each blocking gap. Return the Excel file and a short summary of any inputs still needed. If the environment cannot generate a workbook, return the eight tables in order in a grid that can be pasted into a spreadsheet.
+
+For a completed workbook with fictional data, see the [checklist launch example](https://rahulm38.github.io/skills/examples/campaign-launchpad-demo.xlsx).
