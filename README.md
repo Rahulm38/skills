@@ -1,6 +1,6 @@
 # Skills
 
-49 reusable product and engineering skills. Start with [`superpm`](superpm/SKILL.md) if you are unsure which one to use.
+50 reusable product and engineering skills. Start with [`superpm`](superpm/SKILL.md) if you are unsure which one to use.
 
 [Browse skills](https://rahulm38.github.io/skills/)
 
@@ -30,7 +30,7 @@ Choose a single skill with `--skill <name>`. Review instructions before installi
 
 **Design** — [`building-product-prototypes`](building-product-prototypes/SKILL.md), [`diagram-design`](diagram-design/SKILL.md)
 
-**Go to market** — [`gtm-strategy`](gtm-strategy/SKILL.md), [`positioning`](positioning/SKILL.md), [`pricing`](pricing/SKILL.md)
+**Go to market** — [`campaign-launchpad`](campaign-launchpad/SKILL.md), [`gtm-strategy`](gtm-strategy/SKILL.md), [`positioning`](positioning/SKILL.md), [`pricing`](pricing/SKILL.md)
 
 **Delivery** — [`create-jira-ticket`](create-jira-ticket/SKILL.md), [`grill-ticket-before-code`](grill-ticket-before-code/SKILL.md), [`launch-plan`](launch-plan/SKILL.md), [`prd`](prd/SKILL.md), [`prd-to-tickets`](prd-to-tickets/SKILL.md), [`raise-pr`](raise-pr/SKILL.md), [`reconcile-ticket-pr-feedback`](reconcile-ticket-pr-feedback/SKILL.md), [`verify-and-report-jira`](verify-and-report-jira/SKILL.md)
 
